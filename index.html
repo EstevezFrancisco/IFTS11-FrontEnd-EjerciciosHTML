@@ -4,46 +4,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio 17</title>
+    <title>Ejercicio 18</title>
 </head>
 
 <body>
-    <div style="background-color: lightgray">
+    <header style="background-color: lightgray">
         <h1>Relojería</h1>
-    </div>
-    <div style="background-color: lightgray">
+    </header>
+    <nav style="background-color: lightgray">
         <ul>
+            <li><a href="#bienvenida">Bienvenida</a></li>
             <li><a href="#productos">Productos</a></li>
-            <li><a href="#enlaces">Enlaces externos</a></li>
-            <li><a href="#final">Ir al final de la página</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#enlaces">Enlaces relacionados</a></li>
         </ul>
-    </div>
-    <div style="background-color:lightgray;">
-        <div id="productos">
+    </nav>
+    <main style="background-color:lightgray;">
+        <section id="bienvenida" style="width: 200px; background-color:lightblue;">
+            <h2>Inicio</h2>
+            <article>
+                <h3>Bienvenido!</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, qui reiciendis commodi incidunt
+                    beatae harum sequi! Perspiciatis natus asperiores facilis doloribus error distinctio eos quos
+                    praesentium, aliquam voluptatibus, totam magni!</p>
+            </article>
+        </section>
+        <section id="productos">
             <h2>Productos</h2>
-            <div>
+            <article>
                 <h3>Reloj CA-500WEDD-1B</h3>
                 <img src="img/CA-500WEGG-1B.png" alt="Reloj CA-500WEDD-1B">
-            </div>
-            <div>
+            </article>
+            <article>
                 <h3>Reloj G-8900S-1</h3>
                 <img src="img/G-8900S-1.png" alt="Reloj G-8900S-1">
-            </div>
-            <div>
+            </article>
+            <article>
                 <h3>Reloj W-217H-9AV</h3>
                 <img src="img/W-217H-9AV.png" alt="Reloj W-217H-9AV">
-            </div>
-        </div>
-    </div>
-    <div id="enlaces">
-        <ul>
-            <li><a href="https://www.casio.com/latin/" target="_blank">Sitio oficial de CASIO</a></li>
-            <li><a href="https://es.wikipedia.org/wiki/Reloj" target="_blank">Historia de los relojes</a></li>
-        </ul>
-    </div>
-    <div id="final">
+            </article>
+        </section>
+        <section id="contacto">
+            <fieldset>
+                <legend>Contacto</legend>
+                <form action="#" method="get">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="5" maxlength="25">
+                    <br>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@dominio.com">
+                    <br>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" cols="50" minlength="10" ,
+                        maxlength="500"></textarea><br>
+                    <button type="submit">Enviar</button>
+                </form>
+            </fieldset>
+        </section>
+    </main>
+    <aside id="enlaces" style="background-color:lightgray;">
+        <h2>Enlaces Relacionados</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Descripción</th>
+                    <th>Enlace</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Sitio oficial de CASIO</td>
+                    <td><a href="https://www.casio.com/latin/" target="_blank">https://www.casio.com/latin/</a></td>
+                </tr>
+                <tr>
+                    <td>Historia de los relojes</td>
+                    <td><a href="https://es.wikipedia.org/wiki/Reloj" target="_blank">https://es.wikipedia.org/wiki/Reloj</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </aside>
+    <footer id="final">
         <p>&copy; 2026 Relojería - Derechos reservados</p>
-    </div>
+    </footer>
 </body>
 
 </html>
