@@ -3,9 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio</title>
+    <title>Ejercicio 12</title>
 </head>
 <body>
-    
+    <form action="#" method="post" target="_self">
+
+        <fieldset>
+            <legend>Datos</legend>
+            <label>Campo de texto: </label>
+            <input type="text" name="texto" id="texto">
+
+            <br>
+            <label for="password">Contraseña: </label>
+            <input type="password" name="password" id="password">
+
+            <br>
+            <label for="numeros">Números: </label>
+            <input type="number" name="numeros" id="numeros">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Género</legend>
+            <label>
+                <input type="radio" name="genero" id="genero1" value="masculino">
+                Masculino
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="genero" id="genero2" value="femenino">
+                Femenino
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="genero" id="genero3" value="otro">
+                Otro
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Intereses</legend>
+            <label>
+                <input type="checkbox" name="interes" id="interes1" value="musica">
+                Música
+            </label>
+            <br>
+            <label>
+                <input type="checkbox" name="interes" id="interes2" value="deporte">
+                Deporte
+            </label>
+            <br>
+            <label>
+                <input type="checkbox" name="interes" id="interes3" value="cine" checked>
+                Cine
+            </label>
+        </fieldset>
+
+        <label for="provincia">Provincia: </label>
+        <select id="provincia" name="provincia">
+            <option value="bsas" selected>Buenos Aires</option>
+            <option value="cordoba">Córdoba</option>
+            <option value="mendoza">Mendoza</option>
+        </select>
+
+    </form>
 </body>
 </html>
