@@ -3,32 +3,44 @@
 
 <head>
     <meta charset="UTF-8">
+    <!-- faltaba la etiqueta de cierre </title> -->
     <title>Ejemplo sin errores</title>
 </head>
 
 <body>
-    <h1>Bienvenidos a mi página</h2>
+    <!-- la etiqueta de cierre era </h2> y no </h1> -->
+    <h1>Bienvenidos a mi página</h1>
 
-    <p>Este párrafo tiene una etiqueta <span style="color: limegreen"> que cierra correctamente.</p>
+    <!-- faltaban las etiquetas de cierre </span> y </p> -->
+    <p>Este párrafo tiene una etiqueta <span style="color: limegreen"> que cierra correctamente.</span></p>
 
+    <!-- usa una url interna inexistente, se cambió una externa (link al logo en wikipedia) -->
     <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="Logo HTML" width="200">
 
+    <!-- faltaba "_" en "_blank" -->
     <a href="https://www.google.com" target="_blank">Ir a Google</a>
 
+    <!-- faltaban las etiquetas de cierre </li> -->
     <ol>
         <li>Elemento 1</li>
         <li>Elemento 2</li>
         <li>Elemento 3</li>
     </ol>
 
+    <!-- faltaban etiquetas <thead> y <tbody> -->
+    <!-- y faltaba el primer cierre de etiqueta </tr> -->
     <table>
         <thead>
-            <th>Nombre</th>
-            <th>Edad</th>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+            </tr>
         </thead>
         <tbody>
-            <td>Juan</td>
-            <td>30</td>
+            <tr>
+                <td>Juan</td>
+                <td>30</td>
+            </tr>
         </tbody>
     </table>
 </body>
